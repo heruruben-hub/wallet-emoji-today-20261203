@@ -1,3 +1,5 @@
+"""Wallet mood today: melting under the heat of the market."""
+
 import os
 
 ENTRY = "🫠"
